@@ -2,3 +2,7 @@ chicken
 pizza
 chicken and rice
 meatloaf
+
+Avatar
+The Grey
+Spiderman
